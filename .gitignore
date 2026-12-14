@@ -13,7 +13,9 @@
 serving_dir
 .ipynb_checkpoints/
 !week_6_stream_processing/avro_example/data/rides.csv
-
+.env
+.env*
 # Local course environments and generated media evidence
 .DEV/
 .venv/
+.vscode/
